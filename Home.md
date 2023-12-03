@@ -1,0 +1,1 @@
+[Temperatura](file:///C:/Users/andre/AppData/Local/Temp/MicrosoftEdgeDownloads/6b5942d8-844c-4955-a6ca-c50ca4670792/grafico_2023_11_29.html)
